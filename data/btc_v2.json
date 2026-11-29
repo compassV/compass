@@ -2,7 +2,7 @@
   "schema_version": 2,
   "product": "Compass V2 (Vs): BTC session-anchored directional forecast (Asia / London / NY)",
   "instrument": "BTC-USD",
-  "generated_at_utc": "2026-11-29T16:05:45.358059Z",
+  "generated_at_utc": "2026-11-29T21:15:09.141528Z",
   "sessions": {
     "ASIA": {
       "session": "ASIA",
@@ -13,9 +13,9 @@
       "move_vs_previous_close_pct": -0.2193875023179359,
       "signal": "NO_SIGNAL",
       "raw_direction": "FLAT",
-      "prob_bull": 0.2503531956189149,
-      "prob_bear": 0.31458194177883403,
-      "prob_flat": 0.43506486260225113,
+      "prob_bull": 0.2785406774414348,
+      "prob_bear": 0.2723512365479247,
+      "prob_flat": 0.44910808601064056,
       "regime_on": false,
       "regime_signals": {
         "trend_168h_pct": -1.2815290271444235,
@@ -35,9 +35,9 @@
       "move_vs_previous_close_pct": -0.0018373526685211417,
       "signal": "NO_SIGNAL",
       "raw_direction": "BEAR",
-      "prob_bull": 0.19795500937361918,
-      "prob_bear": 0.640754276200712,
-      "prob_flat": 0.1612907144256687,
+      "prob_bull": 0.3756980921182531,
+      "prob_bear": 0.5122591523239098,
+      "prob_flat": 0.11204275555783705,
       "regime_on": false,
       "regime_signals": {
         "trend_168h_pct": 0.4440620762149461,
@@ -57,9 +57,9 @@
       "move_vs_previous_close_pct": 0.1898711038535561,
       "signal": "NO_SIGNAL",
       "raw_direction": "BULL",
-      "prob_bull": 0.4330995027749354,
-      "prob_bear": 0.35499315633117806,
-      "prob_flat": 0.21190734089388652,
+      "prob_bull": 0.45866964862220144,
+      "prob_bear": 0.3402379252208275,
+      "prob_flat": 0.20109242615697118,
       "regime_on": false,
       "regime_signals": {
         "trend_168h_pct": -1.6813619959024972,
