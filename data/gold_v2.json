@@ -2,28 +2,11 @@
   "schema_version": 2,
   "product": "Compass V2 (Vs): gold session-anchored directional forecast (Asia / London / NY)",
   "instrument": "GC=F",
-  "generated_at_utc": "2026-11-28T20:51:45.416669Z",
+  "generated_at_utc": "2026-11-29T03:34:45.954766Z",
   "sessions": {
     "ASIA": {
       "session": "ASIA",
-      "session_open_utc": "2026-11-25T23:00:00Z",
-      "session_open_price": 3619.800048828125,
-      "current_price": 3603.800048828125,
-      "previous_session_close": 3472.60009765625,
-      "move_vs_previous_close_pct": 3.7781474250497604,
-      "signal": "NO_SIGNAL",
-      "raw_direction": "BULL",
-      "prob_bull": 0.5559824569888977,
-      "prob_bear": 0.2754099476857699,
-      "prob_flat": 0.16860759532533245,
-      "regime_on": false,
-      "regime_signals": {
-        "trend_168h_pct": -6.808720803159563,
-        "momentum_up": false,
-        "dxy_z252": 2.360694841334653,
-        "real_yield_z252": 1.4617364686098144
-      },
-      "forecast_horizon_hours": 8,
+      "state": "NO_RECENT_DATA",
       "drift_state": "WARMUP"
     },
     "LONDON": {
