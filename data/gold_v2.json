@@ -2,7 +2,7 @@
   "schema_version": 2,
   "product": "Compass V2 (Vs): gold session-anchored directional forecast (Asia / London / NY)",
   "instrument": "GC=F",
-  "generated_at_utc": "2026-11-29T03:34:45.954766Z",
+  "generated_at_utc": "2026-11-29T07:33:01.826532Z",
   "sessions": {
     "ASIA": {
       "session": "ASIA",

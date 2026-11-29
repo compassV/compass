@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-29T03:34:40.517171Z",
+  "checked_at_utc": "2026-11-29T07:32:54.598414Z",
   "prev_last_date": "2026-03-30",
   "new_last_date": "2026-11-27",
   "new_rows_appended": 171,
@@ -52,7 +52,7 @@
     "is_cpi_day"
   ],
   "note": "FRED features are not refreshed here (network unreachable from this box). Real-yield / breakeven-inflation / calendar-event features carry forward last observed value. Vg regime detector uses these; treat forecasts on days with stale FRED features accordingly.",
-  "fred_refreshed_at_utc": "2026-11-29T03:34:43.374954Z",
+  "fred_refreshed_at_utc": "2026-11-29T07:32:58.843617Z",
   "fred_fetched": {
     "DFII10": {
       "rows": 4932,
