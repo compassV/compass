@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-02T04:10:16.909822Z",
+  "checked_at_utc": "2026-12-02T11:43:43.016400Z",
   "prev_last_date": "2026-03-30",
   "new_last_date": "2026-12-02",
   "new_rows_appended": 174,
@@ -15,9 +15,9 @@
       "end": "2026-12-01"
     },
     "^VIX": {
-      "rows": 194,
+      "rows": 195,
       "start": "2026-03-02",
-      "end": "2026-12-01"
+      "end": "2026-12-02"
     },
     "DX-Y.NYB": {
       "rows": 192,
@@ -52,7 +52,7 @@
     "is_cpi_day"
   ],
   "note": "FRED features are not refreshed here (network unreachable from this box). Real-yield / breakeven-inflation / calendar-event features carry forward last observed value. Vg regime detector uses these; treat forecasts on days with stale FRED features accordingly.",
-  "fred_refreshed_at_utc": "2026-12-02T04:10:18.997609Z",
+  "fred_refreshed_at_utc": "2026-12-02T11:43:45.934512Z",
   "fred_fetched": {
     "DFII10": {
       "rows": 4935,
