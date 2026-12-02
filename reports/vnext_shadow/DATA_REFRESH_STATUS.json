@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-02T11:43:43.016400Z",
+  "checked_at_utc": "2026-12-02T18:03:04.591092Z",
   "prev_last_date": "2026-03-30",
   "new_last_date": "2026-12-02",
   "new_rows_appended": 174,
@@ -10,9 +10,9 @@
       "end": "2026-12-02"
     },
     "^GSPC": {
-      "rows": 191,
+      "rows": 192,
       "start": "2026-03-02",
-      "end": "2026-12-01"
+      "end": "2026-12-02"
     },
     "^VIX": {
       "rows": 195,
@@ -25,19 +25,19 @@
       "end": "2026-12-02"
     },
     "SLV": {
-      "rows": 191,
+      "rows": 192,
       "start": "2026-03-02",
-      "end": "2026-12-01"
+      "end": "2026-12-02"
     },
     "^TNX": {
-      "rows": 191,
+      "rows": 192,
       "start": "2026-03-02",
-      "end": "2026-12-01"
+      "end": "2026-12-02"
     },
     "^FVX": {
-      "rows": 191,
+      "rows": 192,
       "start": "2026-03-02",
-      "end": "2026-12-01"
+      "end": "2026-12-02"
     }
   },
   "fred_stale_carried_forward": [
@@ -52,7 +52,7 @@
     "is_cpi_day"
   ],
   "note": "FRED features are not refreshed here (network unreachable from this box). Real-yield / breakeven-inflation / calendar-event features carry forward last observed value. Vg regime detector uses these; treat forecasts on days with stale FRED features accordingly.",
-  "fred_refreshed_at_utc": "2026-12-02T11:43:45.934512Z",
+  "fred_refreshed_at_utc": "2026-12-02T18:03:09.461510Z",
   "fred_fetched": {
     "DFII10": {
       "rows": 4935,
