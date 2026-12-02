@@ -2,7 +2,7 @@
   "schema_version": 2,
   "product": "Compass V2 (Vs): BTC session-anchored directional forecast (Asia / London / NY)",
   "instrument": "BTC-USD",
-  "generated_at_utc": "2026-12-02T18:03:14.599242Z",
+  "generated_at_utc": "2026-12-02T21:37:38.582670Z",
   "sessions": {
     "ASIA": {
       "session": "ASIA",
@@ -13,15 +13,15 @@
       "move_vs_previous_close_pct": -2.1959906732428536,
       "signal": "NO_SIGNAL",
       "raw_direction": "BEAR",
-      "prob_bull": 0.34093598529511715,
-      "prob_bear": 0.4474791347783878,
-      "prob_flat": 0.21158487992649497,
+      "prob_bull": 0.27957008769655184,
+      "prob_bear": 0.44213463741384396,
+      "prob_flat": 0.27829527488960426,
       "regime_on": false,
       "regime_signals": {
         "trend_168h_pct": -0.18031651410129745,
         "momentum_up": true,
         "dxy_z252": 2.8230701515798144,
-        "real_yield_z252": null
+        "real_yield_z252": 1.8327552782016043
       },
       "forecast_horizon_hours": 8,
       "drift_state": "WARMUP"
@@ -35,14 +35,14 @@
       "move_vs_previous_close_pct": 0.8163258087239944,
       "signal": "NO_SIGNAL",
       "raw_direction": "BEAR",
-      "prob_bull": 0.2604027683335393,
-      "prob_bear": 0.6381888821509182,
-      "prob_flat": 0.10140834951554246,
+      "prob_bull": 0.17407019220089845,
+      "prob_bear": 0.7337482050065901,
+      "prob_flat": 0.09218160279251128,
       "regime_on": false,
       "regime_signals": {
         "trend_168h_pct": 2.488464084804076,
         "momentum_up": true,
-        "dxy_z252": 2.828567832818513,
+        "dxy_z252": 2.8340475914199095,
         "real_yield_z252": null
       },
       "forecast_horizon_hours": 8,
@@ -57,14 +57,14 @@
       "move_vs_previous_close_pct": -0.1284722222222201,
       "signal": "NO_SIGNAL",
       "raw_direction": "BEAR",
-      "prob_bull": 0.241280109054062,
-      "prob_bear": 0.5356404012281585,
-      "prob_flat": 0.2230794897177795,
+      "prob_bull": 0.16254114659663244,
+      "prob_bear": 0.6493047830408217,
+      "prob_flat": 0.1881540703625458,
       "regime_on": false,
       "regime_signals": {
         "trend_168h_pct": 3.060694474752612,
         "momentum_up": true,
-        "dxy_z252": 2.828567832818513,
+        "dxy_z252": 2.8340475914199095,
         "real_yield_z252": null
       },
       "forecast_horizon_hours": 8,
