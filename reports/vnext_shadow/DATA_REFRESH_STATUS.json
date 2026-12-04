@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-04T15:45:15.841886Z",
+  "checked_at_utc": "2026-12-04T21:27:16.731642Z",
   "prev_last_date": "2026-03-30",
   "new_last_date": "2026-12-04",
   "new_rows_appended": 176,
@@ -52,31 +52,31 @@
     "is_cpi_day"
   ],
   "note": "FRED features are not refreshed here (network unreachable from this box). Real-yield / breakeven-inflation / calendar-event features carry forward last observed value. Vg regime detector uses these; treat forecasts on days with stale FRED features accordingly.",
-  "fred_refreshed_at_utc": "2026-12-04T15:45:18.335402Z",
+  "fred_refreshed_at_utc": "2026-12-04T21:27:20.732612Z",
   "fred_fetched": {
     "DFII10": {
-      "rows": 4937,
+      "rows": 4938,
       "start": "2008-01-01",
-      "end": "2026-12-02",
-      "last_value": 2.91
+      "end": "2026-12-03",
+      "last_value": 2.95
     },
     "DGS10": {
-      "rows": 4937,
+      "rows": 4938,
       "start": "2008-01-01",
-      "end": "2026-12-02",
-      "last_value": 5.07
+      "end": "2026-12-03",
+      "last_value": 5.08
     },
     "DGS2": {
-      "rows": 4937,
+      "rows": 4938,
       "start": "2008-01-01",
-      "end": "2026-12-02",
+      "end": "2026-12-03",
       "last_value": 4.86
     },
     "DGS5": {
-      "rows": 4937,
+      "rows": 4938,
       "start": "2008-01-01",
-      "end": "2026-12-02",
-      "last_value": 4.91
+      "end": "2026-12-03",
+      "last_value": 4.92
     },
     "T10YIE": {
       "rows": 4938,
